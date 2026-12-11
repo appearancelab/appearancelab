@@ -75,7 +75,6 @@ PALab Talks is our invited speaker series.
 
     <p>
       <strong>Venue:</strong> ENS, Salle Jaurès, 29 rue d'Ulm, Paris<br>
-      <strong>Event:</strong> DEC Colloquium
     </p>
 
     <p><strong>Abstract</strong></p>
