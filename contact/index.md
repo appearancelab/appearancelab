@@ -36,8 +36,4 @@ Laboratoire de Sciences Cognitives et Psycholinguistique
 {% include cols.html col1=col1 col2=col2 %}
 ---
 
-## Work with Us
-
-Interested in joining our lab or collaborating with us? We would love to hear from you.
-
-{% include button.html text="Contact Us" link="mailto:bilge.sayim@cnrs.fr?subject=Work%20with%20PALab" %}
+## Work with Us {% include button.html text="Contact Us" link="mailto:bilge.sayim@cnrs.fr?subject=Work%20with%20PALab" %}
