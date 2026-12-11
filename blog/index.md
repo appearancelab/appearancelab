@@ -11,6 +11,41 @@ PALab Talks is our invited speaker series, bringing researchers to the Psychophy
 {% include button.html text="Explore PALab Talks" link="/blog/palab-talks/" %}
 
 ---
+**2026: New publication in *i-Perception***
+
+L-Miao, L., Reynvoet, B., & Sayim, B.
+
+*Spatial anisotropy in small numerosity perception in peripheral vision*
+
+This study investigates how spatial anisotropies in peripheral vision influence the perception of small numerosities.
+
+{% include button.html text="Read the article" link="https://doi.org/10.1177/20416695261511279" %}
+
+---
+
+**10/2026: New publication in *Vision Research***
+
+Gomes Tomaz, Â., Harmening, W. M., Levi, D. M., & Sayim, B.
+
+*Impact of crowding on visual appearance and performance in amblyopia*
+
+The study shows that differences in visual appearance in amblyopia persist even when visual acuity differences are taken into account.
+
+{% include button.html text="Read the article" link="https://doi.org/10.1016/j.visres.2026.108873" %}
+
+---
+
+**09/2026: New preprint on bioRxiv**
+
+L-Miao, L., Öztaş, D. N., Alp, N., & Sayim, B.
+
+*Compression of redundant visual information improves feature discrimination in human vision*
+
+The study investigates how the loss of repeated elements through redundancy masking can improve the perception of visual features.
+
+{% include button.html text="Read the preprint" link="https://doi.org/10.64898/2026.09.07.749904" %}
+
+---
 
 **23–27/08/2026: We presented at ECVP 2026!**
 
@@ -26,12 +61,51 @@ Title: *Beyond visual resolution: Redundancy masking as a limiting factor of fov
 Title: *Action knowledge acquired through VR training influences identification of novel tools under visual crowding*
 
 ---
+**08/2026: New publication in *Consciousness and Cognition***
 
-**2026: New publications from the lab**
+L-Miao, L., Dandan, Y. R., Chen, C., Reynvoet, B., & Sayim, B.
 
-Several new papers from PALab were published in *Psychological Research*, *Journal of Vision*, *Consciousness and Cognition*, *Cognition*, *iScience*, and *Vision Research*, covering visual crowding, redundancy masking, numerosity perception, mental imagery, and amblyopia.
+*Information compression trumps accuracy when viewing groups of faces*
 
-{% include button.html text="View publications" link="/publications/articles/" %}
+The study reveals that observers frequently underestimate the number of faces in peripheral vision while maintaining good face orientation discrimination.
+
+{% include button.html text="Read the article" link="https://doi.org/10.1016/j.concog.2026.104088" %}
+
+---
+
+**07/2026: New publication in *iScience***
+
+Yildirim-Keles, F. Z., Aschwanden, R., & Sayim, B.
+
+*Improvement of peripheral visual discrimination through mental imagery*
+
+The study demonstrates that visual mental imagery can alleviate crowding and improve peripheral visual discrimination.
+
+{% include button.html text="Read the article" link="https://doi.org/10.1016/j.isci.2026.116437" %}
+
+---
+
+**07/2026: New publication in *Journal of Vision***
+
+Dandan, Y. R., L-Miao, L., & Sayim, B.
+
+*Spatial anisotropy in crowding and ensemble perception*
+
+The study reveals spatial asymmetries in both crowding and ensemble emotion perception, highlighting the influence of items closer to the fovea.
+
+{% include button.html text="Read the article" link="https://doi.org/10.1167/jov.26.7.15" %}
+
+---
+
+**07/2026: New publication in *Cognition***
+
+Hansmann-Roth, S., Harmening, W. M., & Sayim, B.
+
+*Compression of visual information in redundancy masking follows grouping and segmentation*
+
+The study examines how perceptual grouping and segmentation determine the units of visual information compression in redundancy masking.
+
+{% include button.html text="Read the article" link="https://doi.org/10.1016/j.cognition.2026.106507" %}
 
 ---
 
@@ -59,6 +133,29 @@ Title: *Interactions of perceived number, density, and compression of visual spa
 
 **Miao's Poster**  
 Title: *Redundancy masking explains underestimation and the radial-tangential anisotropy of numerosity perception*
+
+---
+**02/2026: New publication in *Psychological Research***
+
+Slaski, N., Sayim, B., & Kalénine, S.
+
+*Thematic knowledge survives visual crowding and influences object identification*
+
+The study suggests that semantic relationships between objects can survive visual crowding and influence object recognition.
+
+{% include button.html text="Read the article" link="https://doi.org/10.1007/s00426-026-02247-z" %}
+
+---
+
+**02/2026: New publication in *Journal of Vision***
+
+Lukyanova, V., Ameln, J., Witten, J. L., Gutnikov, A., Freiberg, M., Sayim, B., & Harmening, W. M.
+
+*Sub-cone visual acuity can be achieved with less than 1 arcmin retinal slip*
+
+The study demonstrates that humans can achieve visual acuity beyond the resolution limits imposed by cone spacing with minimal retinal image motion.
+
+{% include button.html text="Read the article" link="https://jov.arvojournals.org/article.aspx?articleid=2811489" %}
 
 ---
 
