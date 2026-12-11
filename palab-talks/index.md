@@ -33,7 +33,9 @@ PALab Talks is our invited speaker series.
 
 .talk-photo img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 30%;
   border-radius: 5px;
 }
 
@@ -62,7 +64,7 @@ PALab Talks is our invited speaker series.
 
   <div class="talk-content">
 
-    <p class="talk-date">5 January 2027 | 11:30–13:00</p>
+    <p class="talk-date">5 January 2027 &bull; 11:30–13:00</p>
 
     <p class="talk-title">Human Natural Identity and Deepfake Processing - Insights from Super-Recognizers, Law Enforcement and Society</p>
 
