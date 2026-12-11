@@ -4,13 +4,7 @@ permalink: /blog/
 nav:
   order: 4
 ---
-## PALab Talks
 
-PALab Talks is our invited speaker series, bringing researchers to the Psychophysics of Appearance Laboratory to share and discuss their latest work.
-
-{% include button.html text="Explore PALab Talks" link="/blog/palab-talks/" %}
-
----
 **2026: New publication in *i-Perception***
 
 Li L-Miao, Bert Reynvoet, and Bilge Sayim published a new article titled *“Spatial anisotropy in small numerosity perception in peripheral vision”* in *i-Perception*.
