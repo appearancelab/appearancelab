@@ -6,14 +6,13 @@ nav_exclude: true
 
 # Articles
 
-## Under Review
-
-L-Miao, L., Reynvoet, B., & Sayim, B. (under review).
-Spatial anisotropy in small numerosity perception in peripheral vision.
-
----
-
 ## 2026
+
+L-Miao, L., Reynvoet, B., & Sayim, B. (2026).
+<a href="https://doi.org/10.1177/20416695261511279" target="_blank">
+Spatial anisotropy in small numerosity perception in peripheral vision
+</a>.
+<i>i-Perception, 17</i>(6), 1–16.
 
 Gomes Tomaz, Â., Harmening, W. M., Levi, D. M., & Sayim, B. (2026).
 <a href="https://doi.org/10.1016/j.visres.2026.108873" target="_blank">
