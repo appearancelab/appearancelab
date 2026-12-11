@@ -56,8 +56,47 @@ PALab Talks is our invited speaker series.
 
 ---
 
-## 2026
+## Upcoming Talks
 
+<div class="talk-entry">
+
+  <div class="talk-content">
+
+    <p class="talk-date">5 January 2027 | 11:30–13:00</p>
+
+    <p class="talk-title">Human Natural Identity and Deepfake Processing - Insights from Super-Recognizers, Law Enforcement and Society</p>
+
+    <p>
+      <strong>Prof. Meike Ramon</strong><br>
+      <span class="talk-affiliation">Bern University of Applied Sciences</span>
+    </p>
+
+    <p>
+      <strong>Venue:</strong> ENS, Salle Jaurès, 29 rue d'Ulm, Paris<br>
+      <strong>Event:</strong> DEC Colloquium
+    </p>
+
+    <p><strong>Abstract</strong></p>
+
+    <p>Recent technological advances and related societal issues have led to a surge of both attention towards and misconceptions around the concept of “face recognition”. The arguably most important facet of face recognition — identity processing — is neither a solved, nor easy problem. On the contrary, it is a typically underestimated, highly complex skill that our brains have developed to efficiently master. Generative AI and the ability to create synthetic identities at scale have given rise to entirely novel questions in this field of facial identity processing research. Using examples of ongoing and future work in my group, I argue that studying cognitive and biological mechanisms of human face identity processing can advance our understanding of brain-behavior relationships and hence the development of efficient biologically inspired automatic solutions. Moreover, it can support the development of human-machine interactions, and facilitate an inter-stakeholder exchange necessary to maintain trust in institutions, and enable innovative research opportunities. Creative approaches to using synthetic identities in particular can play a major role in enhancing trust, privacy, and fairness across a range of applications.</p>
+
+    <p>
+      <a href="https://cognition.ens.fr/en/news/dec-colloquium-10822" target="_blank" rel="noopener noreferrer">More information</a>
+    </p>
+
+  </div>
+
+  <div class="talk-photo">
+    <img src="{{ '/images/meike-ramon.jpg' | relative_url }}" alt="Prof. Meike Ramon">
+  </div>
+
+</div>
+
+---
+
+## Past Talks
+
+### 2026
 <div class="talk-entry">
 
   <div class="talk-content">
