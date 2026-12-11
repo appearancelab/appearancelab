@@ -13,11 +13,15 @@ PALab Talks is our invited speaker series, bringing researchers to the Psychophy
 ---
 **2026: New publication in *i-Perception***
 
-L-Miao, L., Reynvoet, B., & Sayim, B.
+Li L-Miao, Bert Reynvoet, and Bilge Sayim published a new article titled *“Spatial anisotropy in small numerosity perception in peripheral vision”* in *i-Perception*.
 
-*Spatial anisotropy in small numerosity perception in peripheral vision*
+This study investigates how spatial anisotropies in peripheral vision influence small numerosity perception.
 
-This study investigates how spatial anisotropies in peripheral vision influence the perception of small numerosities.
+The article is featured in the special collection *The Perception of Number* under the Early Career Best Paper category.
+
+<img src="{{ '/images/2026-miao-iperception.png' | relative_url }}" 
+     alt="Spatial anisotropy in small numerosity perception in peripheral vision"
+     style="width: 100%; max-width: 600px; height: auto; display: block; margin: 20px auto;">
 
 {% include button.html text="Read the article" link="https://doi.org/10.1177/20416695261511279" %}
 
