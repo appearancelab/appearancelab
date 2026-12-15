@@ -73,4 +73,9 @@
   display: none;
 }
 
+/* Nihan Alp - portrait adjustment */
+.portrait-image[src*="nihan_alp.jpg"] {
+  object-position: 50% 0%;
+}
+
 /*# sourceMappingURL=portrait.css.map */
