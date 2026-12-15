@@ -65,7 +65,7 @@ L-Miao, L., Dandan, Y. R., Chen, C., Reynvoet, B., & Sayim, B.
 
 *Information compression trumps accuracy when viewing groups of faces*
 
-The study reveals that observers frequently underestimate the number of faces in peripheral vision while maintaining good face orientation discrimination.
+We showed that observers frequently underreport the number of faces in peripheral vision while maintaining good face orientation discrimination.
 
 {% include button.html text="Read the article" link="https://doi.org/10.1016/j.concog.2026.104088" %}
 
