@@ -160,6 +160,9 @@ nav:
 - M.Sc. Dandan Yu  
   *(PhD student, University of Lille, 2019–2023)*
   
+  - M.Sc. Miao Li 
+  *(PhD student, University of Lille, 2018–2023)*
+
 - M.Sc. Koen Rummens  
   *(PhD student, University of Bern, 2017–2022)*  
 
