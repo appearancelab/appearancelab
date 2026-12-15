@@ -114,7 +114,7 @@ nav:
 <div class="project-row reverse">
 
   <div class="project-figure">
-    <div class="project-placeholder">Figure coming soon</div>
+    <img src="{{ '/images/numerosity.png' | relative_url }}" alt="Numerosity perception">
   </div>
 
   <div class="project-text">
@@ -156,7 +156,7 @@ nav:
   </div>
 
   <div class="project-figure">
-    <div class="project-placeholder">Figure coming soon</div>
+    <img src="{{ '/images/sustainability.png' | relative_url }}" alt="Sustainability">
   </div>
 
 </div>
