@@ -160,7 +160,7 @@ nav:
 - M.Sc. Dandan Yu  
   *(PhD student, University of Lille, 2019–2023)*
   
-- M.Sc. Miao Li   
+- [M.Sc. Miao Li](https://miaoli-psy.github.io)   
   *(PhD student, University of Lille, 2018–2023)*
 
 - M.Sc. Koen Rummens  
