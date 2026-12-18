@@ -2,7 +2,7 @@
 title: PALab Talks
 permalink: /palab-talks/
 nav:
-  order: 5
+  order: 6
 ---
 
 # PALab Talks
