@@ -51,55 +51,6 @@ nav:
   border-radius: 8px;
 }
 
-/* CSS-only lightbox */
-
-.project-zoom {
-  display: block;
-  cursor: zoom-in;
-}
-
-.project-zoom img {
-  cursor: zoom-in;
-}
-
-a.project-lightbox {
-  display: none;
-  position: fixed;
-  inset: 0;
-  z-index: 99999;
-  background: rgba(0, 0, 0, 0.92);
-  align-items: center;
-  justify-content: center;
-  padding: 30px;
-  box-sizing: border-box;
-  cursor: zoom-out;
-  text-decoration: none;
-}
-
-a.project-lightbox:target {
-  display: flex;
-}
-
-.project-lightbox img {
-  display: block;
-  width: auto;
-  height: auto;
-  max-width: 92vw;
-  max-height: 90vh;
-  object-fit: contain;
-  background: white;
-  border-radius: 4px;
-}
-
-.project-lightbox-close {
-  position: absolute;
-  top: 20px;
-  right: 30px;
-  color: white;
-  font-size: 40px;
-  line-height: 1;
-}
-
 @media (max-width: 750px) {
   .project-row,
   .project-row.reverse {
@@ -122,9 +73,7 @@ a.project-lightbox:target {
   </div>
 
   <div class="project-figure">
-    <a href="#zoom-rm" class="project-zoom" id="thumb-rm" aria-label="Enlarge foveal redundancy masking figure">
-      <img src="{{ '/images/foveal_rm_clean.png' | relative_url }}" alt="Foveal redundancy masking">
-    </a>
+    <img src="{{ '/images/foveal_rm_clean.png' | relative_url }}" alt="Foveal redundancy masking">
   </div>
 
 </div>
@@ -213,9 +162,3 @@ a.project-lightbox:target {
   </div>
 
 </div>
-
-
-<a href="#thumb-rm" class="project-lightbox" id="zoom-rm" aria-label="Close enlarged image">
-  <span class="project-lightbox-close">&times;</span>
-  <img src="{{ '/images/foveal_rm_clean.png' | relative_url }}" alt="Foveal redundancy masking">
-</a>
