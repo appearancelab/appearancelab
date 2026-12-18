@@ -1,3 +1,4 @@
+
 ---
 title: Projects
 permalink: /projects/
@@ -48,77 +49,55 @@ nav:
   height: auto;
   display: block;
   border-radius: 8px;
-  cursor: zoom-in;
-  transition: opacity 0.2s ease;
 }
 
-.project-figure img:hover {
-  opacity: 0.85;
-}
+/* CSS-only lightbox */
 
-.project-image-button {
+.project-zoom {
   display: block;
-  width: 100%;
-  padding: 0;
-  border: none;
-  background: transparent;
   cursor: zoom-in;
 }
 
-/* Image lightbox */
+.project-zoom img {
+  cursor: zoom-in;
+}
 
-#project-lightbox {
+a.project-lightbox {
+  display: none;
   position: fixed;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  max-height: none;
-  margin: 0;
-  padding: 30px;
-  border: none;
-  box-sizing: border-box;
-  background: transparent;
-  overflow: auto;
-}
-
-#project-lightbox[open] {
-  display: flex;
+  z-index: 99999;
+  background: rgba(0, 0, 0, 0.92);
   align-items: center;
   justify-content: center;
+  padding: 30px;
+  box-sizing: border-box;
+  cursor: zoom-out;
+  text-decoration: none;
 }
 
-#project-lightbox::backdrop {
-  background: rgba(0, 0, 0, 0.92);
+a.project-lightbox:target {
+  display: flex;
 }
 
-#project-lightbox-image {
+.project-lightbox img {
   display: block;
   width: auto;
   height: auto;
   max-width: 92vw;
   max-height: 90vh;
   object-fit: contain;
-  border-radius: 4px;
   background: white;
+  border-radius: 4px;
 }
 
-#project-lightbox-close {
-  position: fixed;
-  top: 15px;
+.project-lightbox-close {
+  position: absolute;
+  top: 20px;
   right: 30px;
   color: white;
-  background: transparent;
-  border: none;
-  font-size: 42px;
-  font-weight: normal;
+  font-size: 40px;
   line-height: 1;
-  cursor: pointer;
-  z-index: 1;
-}
-
-#project-lightbox-close:hover {
-  color: #bbb;
 }
 
 @media (max-width: 750px) {
@@ -127,26 +106,6 @@ nav:
     flex-direction: column;
     gap: 30px;
     margin: 50px 0;
-  }
-
-  .project-text,
-  .project-figure {
-    width: 100%;
-  }
-
-  #project-lightbox {
-    padding: 15px;
-  }
-
-  #project-lightbox-image {
-    max-width: 95vw;
-    max-height: 85vh;
-  }
-
-  #project-lightbox-close {
-    top: 12px;
-    right: 15px;
-    font-size: 36px;
   }
 }
 </style>
@@ -163,9 +122,9 @@ nav:
   </div>
 
   <div class="project-figure">
-    <button type="button" class="project-image-button" aria-label="Enlarge foveal redundancy masking figure">
+    <a href="#zoom-rm" class="project-zoom" id="thumb-rm" aria-label="Enlarge foveal redundancy masking figure">
       <img src="{{ '/images/foveal_rm_clean.png' | relative_url }}" alt="Foveal redundancy masking">
-    </button>
+    </a>
   </div>
 
 </div>
@@ -216,9 +175,7 @@ nav:
   </div>
 
   <div class="project-figure">
-    <button type="button" class="project-image-button" aria-label="Enlarge numerosity perception figure">
-      <img src="{{ '/images/numerosity.png' | relative_url }}" alt="Numerosity perception">
-    </button>
+    <img src="{{ '/images/numerosity.png' | relative_url }}" alt="Numerosity perception">
   </div>
 
 </div>
@@ -227,9 +184,7 @@ nav:
 <div class="project-row reverse">
 
   <div class="project-figure">
-    <button type="button" class="project-image-button" aria-label="Enlarge sustainability figure">
-      <img src="{{ '/images/sustainability.png' | relative_url }}" alt="Sustainability">
-    </button>
+    <img src="{{ '/images/sustainability.png' | relative_url }}" alt="Sustainability">
   </div>
 
   <div class="project-text">
@@ -260,54 +215,7 @@ nav:
 </div>
 
 
-<!-- Image lightbox -->
-
-<dialog id="project-lightbox" aria-label="Enlarged project figure">
-
-  <button
-    type="button"
-    id="project-lightbox-close"
-    aria-label="Close enlarged image"
-    autofocus>
-    &times;
-  </button>
-
-  <img id="project-lightbox-image" alt="">
-
-</dialog>
-
-
-<script>
-(function () {
-  const lightbox = document.getElementById('project-lightbox');
-  const lightboxImage = document.getElementById('project-lightbox-image');
-  const closeButton = document.getElementById('project-lightbox-close');
-
-  document.querySelectorAll('.project-image-button').forEach(function (button) {
-    button.addEventListener('click', function () {
-      const image = button.querySelector('img');
-
-      lightboxImage.src = image.currentSrc || image.src;
-      lightboxImage.alt = image.alt;
-
-      lightbox.showModal();
-      document.body.style.overflow = 'hidden';
-    });
-  });
-
-  closeButton.addEventListener('click', function () {
-    lightbox.close();
-  });
-
-  lightbox.addEventListener('click', function (event) {
-    if (event.target === lightbox) {
-      lightbox.close();
-    }
-  });
-
-  lightbox.addEventListener('close', function () {
-    document.body.style.overflow = '';
-    lightboxImage.removeAttribute('src');
-  });
-})();
-</script>
+<a href="#thumb-rm" class="project-lightbox" id="zoom-rm" aria-label="Close enlarged image">
+  <span class="project-lightbox-close">&times;</span>
+  <img src="{{ '/images/foveal_rm_clean.png' | relative_url }}" alt="Foveal redundancy masking">
+</a>
