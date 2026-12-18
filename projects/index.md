@@ -1,3 +1,4 @@
+
 ---
 title: Projects
 nav:
@@ -47,6 +48,77 @@ nav:
   height: auto;
   display: block;
   border-radius: 8px;
+  cursor: zoom-in;
+  transition: opacity 0.2s ease;
+}
+
+.project-figure img:hover {
+  opacity: 0.85;
+}
+
+.project-image-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+/* Image lightbox */
+
+#project-lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 30px;
+  border: none;
+  box-sizing: border-box;
+  background: transparent;
+  overflow: auto;
+}
+
+#project-lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#project-lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.92);
+}
+
+#project-lightbox-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 92vw;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 4px;
+  background: white;
+}
+
+#project-lightbox-close {
+  position: fixed;
+  top: 15px;
+  right: 30px;
+  color: white;
+  background: transparent;
+  border: none;
+  font-size: 42px;
+  font-weight: normal;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 1;
+}
+
+#project-lightbox-close:hover {
+  color: #bbb;
 }
 
 @media (max-width: 750px) {
@@ -56,6 +128,26 @@ nav:
     gap: 30px;
     margin: 50px 0;
   }
+
+  .project-text,
+  .project-figure {
+    width: 100%;
+  }
+
+  #project-lightbox {
+    padding: 15px;
+  }
+
+  #project-lightbox-image {
+    max-width: 95vw;
+    max-height: 85vh;
+  }
+
+  #project-lightbox-close {
+    top: 12px;
+    right: 15px;
+    font-size: 36px;
+  }
 }
 </style>
 
@@ -63,15 +155,17 @@ nav:
 <div class="project-row">
 
   <div class="project-text">
-    <h2>Object Knowledge Under Visual Crowding</h2>
+    <h2>Foveal Redundancy Masking and Alternative Measures Beyond Enumeration</h2>
 
     <p>
-    Our visual environments are often complex and cluttered, which can challenge the perception of objects. In particular, when objects are seen in the visual periphery and are surrounded by other objects, we experience a phenomenon known as visual crowding, which impairs target identification. The processing of manipulable objects recruits different types of knowledge about their use and interaction. Such knowledge has been shown to influence cognitive processes involved in object perception, including object categorization, but only in relatively simple visual settings. It remains unclear whether these representations can also influence lower-level processes involved in object identification, and whether they may therefore help us identify objects in visually complex environments, particularly under visual crowding.
+    Redundancy masking refers to a compression of visual information in displays containing repetitive items. It has so far been well characterized in peripheral vision; however, it remains unclear whether it also occurs in foveal vision. More recently, we have aimed to develop alternative ways of measuring redundancy masking beyond explicit number reports. We explore appearance-based and perceptual measures that can reveal information loss.
     </p>
   </div>
 
   <div class="project-figure">
-    <div class="project-placeholder">Figure coming soon</div>
+    <button type="button" class="project-image-button" aria-label="Enlarge foveal redundancy masking figure">
+      <img src="{{ '/images/foveal_rm_clean.png' | relative_url }}" alt="Foveal redundancy masking">
+    </button>
   </div>
 
 </div>
@@ -95,27 +189,6 @@ nav:
 
 
 <div class="project-row">
-
-  <div class="project-text">
-    <h2>Foveal Redundancy Masking and Alternative Measures Beyond Enumeration</h2>
-
-    <p>
-    Redundancy masking refers to a compression of visual information in displays containing repetitive items. It has so far been well characterized in peripheral vision; however, it remains unclear whether it also occurs in foveal vision. More recently, we have aimed to develop alternative ways of measuring redundancy masking beyond explicit number reports. We explore appearance-based and perceptual measures that can reveal information loss.  
-    </p>
-  </div>
-
-  <div class="project-figure">
-    <img src="{{ '/images/foveal_rm_clean.png' | relative_url }}" alt="Foveal redundancy masking">
-  </div>
-
-</div>
-
-
-<div class="project-row reverse">
-
-  <div class="project-figure">
-    <img src="{{ '/images/numerosity.png' | relative_url }}" alt="Numerosity perception">
-  </div>
 
   <div class="project-text">
     <h2>Spatial Constraints on Numerosity Perception</h2>
@@ -142,10 +215,22 @@ nav:
     </p>
   </div>
 
+  <div class="project-figure">
+    <button type="button" class="project-image-button" aria-label="Enlarge numerosity perception figure">
+      <img src="{{ '/images/numerosity.png' | relative_url }}" alt="Numerosity perception">
+    </button>
+  </div>
+
 </div>
 
 
-<div class="project-row">
+<div class="project-row reverse">
+
+  <div class="project-figure">
+    <button type="button" class="project-image-button" aria-label="Enlarge sustainability figure">
+      <img src="{{ '/images/sustainability.png' | relative_url }}" alt="Sustainability">
+    </button>
+  </div>
 
   <div class="project-text">
     <h2>Sustainability: Knowledge, Perception, and Behavior</h2>
@@ -155,8 +240,74 @@ nav:
     </p>
   </div>
 
+</div>
+
+
+<div class="project-row">
+
+  <div class="project-text">
+    <h2>Object Knowledge Under Visual Crowding</h2>
+
+    <p>
+    Our visual environments are often complex and cluttered, which can challenge the perception of objects. In particular, when objects are seen in the visual periphery and are surrounded by other objects, we experience a phenomenon known as visual crowding, which impairs target identification. The processing of manipulable objects recruits different types of knowledge about their use and interaction. Such knowledge has been shown to influence cognitive processes involved in object perception, including object categorization, but only in relatively simple visual settings. It remains unclear whether these representations can also influence lower-level processes involved in object identification, and whether they may therefore help us identify objects in visually complex environments, particularly under visual crowding.
+    </p>
+  </div>
+
   <div class="project-figure">
-    <img src="{{ '/images/sustainability.png' | relative_url }}" alt="Sustainability">
+    <div class="project-placeholder">Figure coming soon</div>
   </div>
 
 </div>
+
+
+<!-- Image lightbox -->
+
+<dialog id="project-lightbox" aria-label="Enlarged project figure">
+
+  <button
+    type="button"
+    id="project-lightbox-close"
+    aria-label="Close enlarged image"
+    autofocus>
+    &times;
+  </button>
+
+  <img id="project-lightbox-image" alt="">
+
+</dialog>
+
+
+<script>
+(function () {
+  const lightbox = document.getElementById('project-lightbox');
+  const lightboxImage = document.getElementById('project-lightbox-image');
+  const closeButton = document.getElementById('project-lightbox-close');
+
+  document.querySelectorAll('.project-image-button').forEach(function (button) {
+    button.addEventListener('click', function () {
+      const image = button.querySelector('img');
+
+      lightboxImage.src = image.currentSrc || image.src;
+      lightboxImage.alt = image.alt;
+
+      lightbox.showModal();
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  closeButton.addEventListener('click', function () {
+    lightbox.close();
+  });
+
+  lightbox.addEventListener('click', function (event) {
+    if (event.target === lightbox) {
+      lightbox.close();
+    }
+  });
+
+  lightbox.addEventListener('close', function () {
+    document.body.style.overflow = '';
+    lightboxImage.removeAttribute('src');
+  });
+})();
+</script>
