@@ -2,7 +2,7 @@
 title: News
 permalink: /blog/
 nav:
-  order: 4
+  order: 5
 ---
 
 **2026: New publication in *i-Perception***
