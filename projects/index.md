@@ -1,6 +1,6 @@
-
 ---
 title: Projects
+permalink: /projects/
 nav:
   order: 3
 ---
